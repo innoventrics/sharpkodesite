@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .bg-gradient {
+    @apply bg-gradient-to-tr from-[#007bff] to-[#00103F];
+  }
+
+  .tab {
+    @apply sm:text-xl text-lg px-4 py-2 w-fit rounded-lg capitalize border border-solid border-[#38b6ff] cursor-pointer transition-all duration-300;
+  }
+}
